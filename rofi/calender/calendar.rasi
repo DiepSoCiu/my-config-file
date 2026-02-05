@@ -1,0 +1,102 @@
+* {
+    /* Colors - Gruvbox Dark Theme */
+    bg:                     #282828;
+    bg-alt:                 #3c3836;
+    fg:                     #ebdbb2;
+    fg-alt:                 #d5c4a1;
+    accent:                 #fabd2f;
+    urgent:                 #fe8019;
+    active:                 #b8bb26;
+    selected:               #458588;
+
+    background-color:       transparent;
+    text-color:             @fg;
+    font:                   "JetBrains Mono 10";
+
+    border-color:           @accent;
+    separatorcolor:         @accent;
+}
+
+window {
+    width:                  450px;
+    background-color:       @bg;
+    border:                 2px;
+    border-color:           @accent;
+    border-radius:          12px;
+    padding:                20px;
+}
+
+mainbox {
+    children:               [ message, listview ];
+    spacing:                15px;
+    padding:                0px;
+}
+
+message {
+    background-color:       @bg-alt;
+    border:                 2px;
+    border-color:           @selected;
+    border-radius:          8px;
+    padding:                12px;
+}
+
+textbox {
+    text-color:             @accent;
+    font:                   "JetBrains Mono Bold 10";
+}
+
+listview {
+    lines:                  15;
+    columns:                1;
+    scrollbar:              false;
+    spacing:                3px;
+    padding:                5px 0px;
+    fixed-height:           true;
+}
+
+element {
+    padding:                8px 12px;
+    border-radius:          6px;
+    background-color:       transparent;
+}
+
+element normal.normal {
+    background-color:       transparent;
+    text-color:             @fg;
+}
+
+element selected.normal {
+    background-color:       @selected;
+    text-color:             @bg;
+    font:                   "JetBrains Mono Bold 10";
+}
+
+element alternate.normal {
+    background-color:       transparent;
+    text-color:             @fg;
+}
+
+element normal.urgent {
+    background-color:       transparent;
+    text-color:             @urgent;
+    font:                   "JetBrains Mono Bold 10";
+}
+
+element selected.urgent {
+    background-color:       @urgent;
+    text-color:             @bg;
+    font:                   "JetBrains Mono Bold 11";
+}
+
+inputbar {
+    children:               [ prompt ];
+    padding:                12px;
+    background-color:       @bg-alt;
+    border-radius:          8px;
+    margin:                 0px 0px 10px 0px;
+}
+
+prompt {
+    text-color:             @accent;
+    font:                   "JetBrains Mono Bold 12";
+}

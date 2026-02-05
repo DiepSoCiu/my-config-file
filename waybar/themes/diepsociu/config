@@ -1,0 +1,52 @@
+//* ----------- 💫 https://github.com/JaKooLit 💫 -------- */
+//* ............................................*/
+//* .............CAMELLIA.......................*/
+//* ............................................*/
+//* --- 👍 designed by https://github.com/Krautt  👍 --- */
+
+{
+
+"include": [
+  "$HOME/.config/waybar/themes/diepsociu/Modules",
+  "$HOME/.config/waybar/themes/diepsociu/ModulesWorkspaces",
+  "$HOME/.config/waybar/themes/diepsociu/ModulesCustom",
+  "$HOME/.config/waybar/themes/diepsociu/ModulesGroups",
+  "$HOME/.config/waybar/themes/diepsociu/UserModules",
+  ],
+"layer": "top",
+//"mode": "dock",
+"exclusive": true,
+"passthrough": false,
+"position": "top",
+"spacing": 3,
+"fixed-center": true,
+"ipc": true,
+"margin-top": 0,
+"margin-left": 0,
+"margin-right": 0,
+
+"modules-left": [
+	"hyprland/workspaces#rw",
+	"custom/minimize",
+	],
+
+"modules-center": [
+	"clock",
+	],
+
+"modules-right": [
+	"custom/input_method",
+	"custom/separator#blank",
+	"battery",
+	"custom/separator#blank",
+	"backlight",
+	"custom/separator#blank",
+	"bluetooth",
+	"custom/separator#blank",
+	"pulseaudio",
+	"custom/separator#blank",
+	"network",
+    "custom/separator#line",
+	"custom/power",
+	],
+}
